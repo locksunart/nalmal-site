@@ -1,0 +1,2 @@
+# AdMob 게시자 ID를 받으면 아래 줄의 pub-XXXXXXXXXXXXXXXX를 교체 (계획 M14, 04 §5-1)
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
