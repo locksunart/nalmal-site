@@ -10,14 +10,15 @@
 <tr><th>구분</th><th>항목</th><th>목적</th><th>보관 위치</th></tr>
 <tr><td>학습 기록</td><td>학습한 단어, 복습 일정, 정답 여부, 학습 시간</td><td>복습 일정 계산, 기록 화면</td><td><strong>이용자 기기 안에만 저장</strong>(서버로 보내지 않음)</td></tr>
 <tr><td>설정</td><td>글자 크기, 알림 시간, 하루 분량</td><td>앱 설정 유지</td><td>기기 안</td></tr>
+<tr><td>이용 통계</td><td>앱 내 학습·광고 흐름 이벤트, Firebase Analytics의 자동 수집 항목</td><td>앱 기능 및 광고 운영 개선</td><td>Google Firebase</td></tr>
+<tr><td>원격 설정</td><td>국가·언어·시간대, 플랫폼/OS 버전, Firebase Android 앱 ID·설치 식별자, 앱 패키지명, Remote Config SDK 버전</td><td>광고 운영 설정을 안전하게 내려받기</td><td>Google Firebase</td></tr>
 <tr><td>광고 식별자</td><td>광고 ID(Android AAID / iOS IDFA, 동의 시)</td><td>광고 제공·빈도 제한·부정 클릭 방지</td><td>Google AdMob</td></tr>
-<tr><td>기기·이용 정보</td><td>기기 모델, OS 버전, 앱 버전, 익명 이용 이벤트(세션 완료, 광고 노출·닫힘 등), 학습한 단어 ID별 정답률(개인 식별 불가)</td><td>서비스 개선, 광고 운영</td><td>Google Firebase(Analytics, 원격 설정)</td></tr>
 </table>
 <h2>2. 제3자 제공 및 처리 위탁</h2>
 <table>
 <tr><th>받는 자</th><th>목적</th><th>항목</th><th>국외 이전</th></tr>
 <tr><td>Google LLC (AdMob)</td><td>맞춤형/비맞춤형 광고 제공</td><td>광고 ID, 기기 정보, IP 주소</td><td>미국 등, 앱 이용 시 전송</td></tr>
-<tr><td>Google LLC (Firebase)</td><td>이용 통계, 원격 설정</td><td>익명 이벤트, 기기 정보, 앱 인스턴스 ID</td><td>미국 등, 앱 이용 시 전송</td></tr>
+<tr><td>Google LLC (Firebase Analytics·Remote Config)</td><td>이용 통계 분석, 원격 광고 설정 제공</td><td>위 표의 이용 통계·원격 설정 항목</td><td>미국 등, 앱 이용 시 전송</td></tr>
 </table>
 <p>광고 사업자의 처리방침: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
 <h2>3. 행태정보 처리와 거부 방법</h2>
@@ -26,7 +27,7 @@
 <li>Android: 설정 &gt; 개인정보 보호 &gt; 광고 &gt; 광고 ID 삭제</li>
 <li>iOS: 설정 &gt; 개인정보 보호 및 보안 &gt; 추적 &gt; 허용 안 함</li>
 </ul>
-<p>앱 설정의 &#x27;이용 통계 보내기&#x27;를 끄면 익명 이용 이벤트를 보내지 않습니다.</p>
+<p>앱 설정의 <strong>&#x27;이용 통계 보내기&#x27;</strong>를 끄면 이후 Firebase Analytics의 자동 수집과 앱 내 이용 통계 이벤트 전송을 중단합니다. 이 설정은 원격 광고 설정을 받기 위한 Firebase Remote Config의 기술 정보 전송을 중단하지 않으며, 이미 수집된 분석 데이터의 삭제를 뜻하지 않습니다.</p>
 <h2>4. 보유 기간과 파기</h2>
 <p>학습 기록과 설정은 기기에만 저장되며 앱을 삭제하면 함께 지워집니다. 기기의 Google 백업이 켜져 있으면 Android 백업 기능으로 기기를 옮길 때 함께 옮겨질 수 있습니다.</p>
 <h2>5. 아동</h2>
